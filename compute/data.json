@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24",
+ "updated": "2026-12-16",
  "currency": "USD",
  "notes": "Specs from vendor datasheets and the TechPowerUp GPU database; prices from the linked trackers and articles. Compute figures are dense (no sparsity).",
  "categories": {
@@ -11,139 +11,12 @@
  },
  "items": [
   {
-   "id": "rtx5090",
-   "name": "GeForce RTX 5090",
-   "vendor": "NVIDIA",
-   "category": "consumer",
-   "year": 2025,
-   "price": 6450,
-   "price_basis": "new",
-   "msrp": 1999,
-   "mem_gb": 32,
-   "mem_type": "GDDR7",
-   "mem_bw": 1792,
-   "matrix": "680 Tensor (5th gen)",
-   "fp16": 419,
-   "fp8": 838,
-   "int8": 838,
-   "fp4": 1676,
-   "power_w": 575,
-   "interconnect": "PCIe 5.0 x16",
-   "estimated": [],
-   "notes": "Newegg $6,449.99 (Nov 23); Amazon ~$7,280. Little or no stock at MSRP. FP16 uses FP16 accumulate.",
-   "sources": [
-    "https://videocardprices.com/card/nvidia-rtx-5090/",
-    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
-    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
-  },
-  {
-   "id": "rtx5080",
-   "name": "GeForce RTX 5080",
-   "vendor": "NVIDIA",
-   "category": "consumer",
-   "year": 2025,
-   "price": 2250,
-   "price_basis": "new",
-   "msrp": 999,
-   "mem_gb": 16,
-   "mem_type": "GDDR7",
-   "mem_bw": 960,
-   "matrix": "336 Tensor (5th gen)",
-   "fp16": 225,
-   "fp8": 450,
-   "int8": 450,
-   "fp4": 900,
-   "power_w": 360,
-   "interconnect": "PCIe 5.0 x16",
-   "estimated": [
-    "fp16",
-    "fp8",
-    "int8",
-    "fp4"
-   ],
-   "notes": "Lowest listed US price ~$2,250 (Nov 2026). Tensor figures are vendor sparse numbers halved.",
-   "sources": [
-    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
-    "https://computingforgeeks.com/gpu-prices/",
-    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
-  },
-  {
-   "id": "rtx5070ti",
-   "name": "GeForce RTX 5070 Ti",
-   "vendor": "NVIDIA",
-   "category": "consumer",
-   "year": 2025,
-   "price": 1500,
-   "price_basis": "new",
-   "msrp": 749,
-   "mem_gb": 16,
-   "mem_type": "GDDR7",
-   "mem_bw": 896,
-   "matrix": "280 Tensor (5th gen)",
-   "fp16": 176,
-   "fp8": 352,
-   "int8": 352,
-   "fp4": 703,
-   "power_w": 300,
-   "interconnect": "PCIe 5.0 x16",
-   "estimated": [
-    "fp16",
-    "fp8",
-    "int8",
-    "fp4"
-   ],
-   "notes": "Tensor figures are vendor sparse numbers halved.",
-   "sources": [
-    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
-    "https://computingforgeeks.com/gpu-prices/",
-    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
-  },
-  {
-   "id": "rtx5070",
-   "name": "GeForce RTX 5070",
-   "vendor": "NVIDIA",
-   "category": "consumer",
-   "year": 2025,
-   "price": 899,
-   "price_basis": "new",
-   "msrp": 549,
-   "mem_gb": 12,
-   "mem_type": "GDDR7",
-   "mem_bw": 672,
-   "matrix": "192 Tensor (5th gen)",
-   "fp16": 123,
-   "fp8": 247,
-   "int8": 247,
-   "fp4": 494,
-   "power_w": 250,
-   "interconnect": "PCIe 5.0 x16",
-   "estimated": [
-    "fp16",
-    "fp8",
-    "int8",
-    "fp4"
-   ],
-   "notes": "Amazon.com listings $909–$950, backordered (Nov 11).",
-   "sources": [
-    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
-    "https://computingforgeeks.com/gpu-prices/",
-    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
-  },
-  {
    "id": "rtx5060ti16",
    "name": "GeForce RTX 5060 Ti 16GB",
    "vendor": "NVIDIA",
    "category": "consumer",
    "year": 2025,
-   "price": 830,
+   "price": 799,
    "price_basis": "new",
    "msrp": 429,
    "mem_gb": 16,
@@ -162,11 +35,237 @@
     "int8",
     "fp4"
    ],
-   "notes": "Cheapest new 16 GB NVIDIA card. Amazon.com $829.99 (Nov 11).",
+   "notes": "Dec 3, 2026 US street price $799 (MSRP $429). Tensor figures are vendor sparse numbers halved.",
    "sources": [
+    "https://www.shanethegamer.com/research/gpu-price/",
     "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
     "https://computingforgeeks.com/gpu-prices/",
     "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "rtx5070",
+   "name": "GeForce RTX 5070",
+   "vendor": "NVIDIA",
+   "category": "consumer",
+   "year": 2025,
+   "price": 799,
+   "price_basis": "new",
+   "msrp": 549,
+   "mem_gb": 12,
+   "mem_type": "GDDR7",
+   "mem_bw": 672,
+   "matrix": "192 Tensor (5th gen)",
+   "fp16": 123,
+   "fp8": 247,
+   "int8": 247,
+   "fp4": 494,
+   "power_w": 250,
+   "interconnect": "PCIe 5.0 x16",
+   "estimated": [
+    "fp16",
+    "fp8",
+    "int8",
+    "fp4"
+   ],
+   "notes": "Dec 3, 2026 US street price $799 (MSRP $549). Tensor figures are vendor sparse numbers halved.",
+   "sources": [
+    "https://www.shanethegamer.com/research/gpu-price/",
+    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
+    "https://computingforgeeks.com/gpu-prices/",
+    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "rtx5070ti",
+   "name": "GeForce RTX 5070 Ti",
+   "vendor": "NVIDIA",
+   "category": "consumer",
+   "year": 2025,
+   "price": 1479,
+   "price_basis": "new",
+   "msrp": 749,
+   "mem_gb": 16,
+   "mem_type": "GDDR7",
+   "mem_bw": 896,
+   "matrix": "280 Tensor (5th gen)",
+   "fp16": 176,
+   "fp8": 352,
+   "int8": 352,
+   "fp4": 703,
+   "power_w": 300,
+   "interconnect": "PCIe 5.0 x16",
+   "estimated": [
+    "fp16",
+    "fp8",
+    "int8",
+    "fp4"
+   ],
+   "notes": "Dec 3, 2026 US street price $1,479 (MSRP $749). Tensor figures are vendor sparse numbers halved.",
+   "sources": [
+    "https://www.shanethegamer.com/research/gpu-price/",
+    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
+    "https://computingforgeeks.com/gpu-prices/",
+    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "rtx5080",
+   "name": "GeForce RTX 5080",
+   "vendor": "NVIDIA",
+   "category": "consumer",
+   "year": 2025,
+   "price": 2149,
+   "price_basis": "new",
+   "msrp": 999,
+   "mem_gb": 16,
+   "mem_type": "GDDR7",
+   "mem_bw": 960,
+   "matrix": "336 Tensor (5th gen)",
+   "fp16": 225,
+   "fp8": 450,
+   "int8": 450,
+   "fp4": 900,
+   "power_w": 360,
+   "interconnect": "PCIe 5.0 x16",
+   "estimated": [
+    "fp16",
+    "fp8",
+    "int8",
+    "fp4"
+   ],
+   "notes": "Dec 3, 2026 US street price $2,149 (MSRP $999). Tensor figures are vendor sparse numbers halved.",
+   "sources": [
+    "https://www.shanethegamer.com/research/gpu-price/",
+    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
+    "https://computingforgeeks.com/gpu-prices/",
+    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "rtx5090",
+   "name": "GeForce RTX 5090",
+   "vendor": "NVIDIA",
+   "category": "consumer",
+   "year": 2025,
+   "price": 6499,
+   "price_basis": "new",
+   "msrp": 1999,
+   "mem_gb": 32,
+   "mem_type": "GDDR7",
+   "mem_bw": 1792,
+   "matrix": "680 Tensor (5th gen)",
+   "fp16": 419,
+   "fp8": 838,
+   "int8": 838,
+   "fp4": 1676,
+   "power_w": 575,
+   "interconnect": "PCIe 5.0 x16",
+   "estimated": [],
+   "notes": "Dec 3, 2026 street $6,499 (MSRP $1,999). Little or no stock near MSRP. FP16 uses FP16 accumulate.",
+   "sources": [
+    "https://www.shanethegamer.com/research/gpu-price/",
+    "https://videocardprices.com/card/nvidia-rtx-5090/",
+    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
+    "https://www.nvidia.com/en-us/geforce/graphics-cards/50-series/",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "rx9070",
+   "name": "Radeon RX 9070",
+   "vendor": "AMD",
+   "category": "consumer",
+   "year": 2025,
+   "price": 919,
+   "price_basis": "new",
+   "msrp": 549,
+   "mem_gb": 16,
+   "mem_type": "GDDR6",
+   "mem_bw": 640,
+   "matrix": "112 AI Accelerators (RDNA 4)",
+   "fp16": 145,
+   "fp8": 289,
+   "int8": 289,
+   "fp4": null,
+   "power_w": 220,
+   "interconnect": "PCIe 5.0 x16",
+   "estimated": [
+    "fp16",
+    "fp8",
+    "int8"
+   ],
+   "notes": "Dec 3, 2026 US street price $919 (MSRP $549). Tensor figures are vendor sparse numbers halved.",
+   "sources": [
+    "https://www.shanethegamer.com/research/gpu-price/",
+    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
+    "https://computingforgeeks.com/gpu-prices/",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "rx9070xt",
+   "name": "Radeon RX 9070 XT",
+   "vendor": "AMD",
+   "category": "consumer",
+   "year": 2025,
+   "price": 999,
+   "price_basis": "new",
+   "msrp": 599,
+   "mem_gb": 16,
+   "mem_type": "GDDR6",
+   "mem_bw": 640,
+   "matrix": "128 AI Accelerators (RDNA 4)",
+   "fp16": 195,
+   "fp8": 389,
+   "int8": 389,
+   "fp4": null,
+   "power_w": 304,
+   "interconnect": "PCIe 5.0 x16",
+   "estimated": [
+    "fp16",
+    "fp8",
+    "int8"
+   ],
+   "notes": "Dec 3, 2026 US street price $999 (MSRP $599). Tensor figures are vendor sparse numbers halved.",
+   "sources": [
+    "https://www.shanethegamer.com/research/gpu-price/",
+    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
+    "https://computingforgeeks.com/gpu-prices/",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "arcb580",
+   "name": "Arc B580",
+   "vendor": "Intel",
+   "category": "consumer",
+   "year": 2024,
+   "price": 616,
+   "price_basis": "new",
+   "msrp": 249,
+   "mem_gb": 12,
+   "mem_type": "GDDR6",
+   "mem_bw": 456,
+   "matrix": "160 XMX engines (Xe2)",
+   "fp16": 117,
+   "fp8": null,
+   "int8": 233,
+   "fp4": null,
+   "power_w": 190,
+   "interconnect": "PCIe 4.0 x8",
+   "estimated": [
+    "fp16"
+   ],
+   "notes": "Back in stock but at $616 street (Dec 3, 2026) vs $250 MSRP.",
+   "sources": [
+    "https://www.shanethegamer.com/research/gpu-price/",
+    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
+    "https://computingforgeeks.com/gpu-prices/",
     "https://www.techpowerup.com/gpu-specs/"
    ]
   },
@@ -197,12 +296,40 @@
    ]
   },
   {
+   "id": "rx7900xtx",
+   "name": "Radeon RX 7900 XTX",
+   "vendor": "AMD",
+   "category": "consumer",
+   "year": 2022,
+   "price": 1475,
+   "price_basis": "new",
+   "msrp": 999,
+   "mem_gb": 24,
+   "mem_type": "GDDR6",
+   "mem_bw": 960,
+   "matrix": "192 AI Accelerators (RDNA 3)",
+   "fp16": 123,
+   "fp8": null,
+   "int8": 123,
+   "fp4": null,
+   "power_w": 355,
+   "interconnect": "PCIe 4.0 x16",
+   "estimated": [
+    "price"
+   ],
+   "notes": "New listings ranged $1,130 (Sep 17) to $1,821 (Oct 17, 2026); price is that range's midpoint. WMMA, no FP8.",
+   "sources": [
+    "https://openclawdc.com/blog/rtx-50-super-cancelled-what-to-buy/",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
    "id": "rtx3090",
    "name": "GeForce RTX 3090 (used)",
    "vendor": "NVIDIA",
    "category": "consumer",
    "year": 2020,
-   "price": 1626,
+   "price": 1604,
    "price_basis": "used",
    "msrp": 1499,
    "mem_gb": 24,
@@ -216,127 +343,131 @@
    "power_w": 350,
    "interconnect": "PCIe 4.0 x16, NVLink 112.5 GB/s",
    "estimated": [],
-   "notes": "Used eBay US average ~$1,626 (Nov 14, 2026; fair range $1,540–1,660). No FP8. Last GeForce with NVLink.",
+   "notes": "Used eBay, December 2026 average of the cheapest listings ~$1,604 (daily $1,435–1,693). No FP8. Last GeForce with NVLink.",
    "sources": [
+    "https://gpupoet.com/gpu/learn/price/december-2026/nvidia-geforce-rtx-3090",
     "https://openclawdc.com/gear/rtx-3090/",
     "https://www.techpowerup.com/gpu-specs/"
    ]
   },
   {
-   "id": "rx9070xt",
-   "name": "Radeon RX 9070 XT",
-   "vendor": "AMD",
-   "category": "consumer",
-   "year": 2025,
-   "price": 950,
-   "price_basis": "new",
-   "msrp": 599,
-   "mem_gb": 16,
-   "mem_type": "GDDR6",
-   "mem_bw": 640,
-   "matrix": "128 AI Accelerators (RDNA 4)",
-   "fp16": 195,
-   "fp8": 389,
-   "int8": 389,
-   "fp4": null,
-   "power_w": 304,
-   "interconnect": "PCIe 5.0 x16",
    "estimated": [
     "fp16",
-    "fp8",
-    "int8"
+    "int8",
+    "power_w"
    ],
-   "notes": "Matrix figures are AMD sparse numbers halved.",
-   "sources": [
-    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
-    "https://computingforgeeks.com/gpu-prices/",
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
-  },
-  {
-   "id": "rx9070",
-   "name": "Radeon RX 9070",
-   "vendor": "AMD",
-   "category": "consumer",
-   "year": 2025,
-   "price": 750,
-   "price_basis": "new",
-   "msrp": 549,
-   "mem_gb": 16,
-   "mem_type": "GDDR6",
-   "mem_bw": 640,
-   "matrix": "112 AI Accelerators (RDNA 4)",
-   "fp16": 145,
-   "fp8": 289,
-   "int8": 289,
-   "fp4": null,
-   "power_w": 220,
-   "interconnect": "PCIe 5.0 x16",
-   "estimated": [
-    "fp16",
-    "fp8",
-    "int8"
-   ],
-   "notes": "Amazon.com XFX Swift $859.99 (Nov 11); lowest listed ~$750.",
-   "sources": [
-    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
-    "https://computingforgeeks.com/gpu-prices/",
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
-  },
-  {
-   "id": "rx7900xtx",
-   "name": "Radeon RX 7900 XTX",
-   "vendor": "AMD",
-   "category": "consumer",
-   "year": 2022,
-   "price": null,
-   "price_basis": null,
-   "msrp": 999,
-   "mem_gb": 24,
-   "mem_type": "GDDR6",
-   "mem_bw": 960,
-   "matrix": "192 AI Accelerators (RDNA 3)",
-   "fp16": 123,
+   "msrp": 910,
+   "fp16": 115,
    "fp8": null,
-   "int8": 123,
+   "int8": 230,
    "fp4": null,
-   "power_w": 355,
-   "interconnect": "PCIe 4.0 x16",
-   "estimated": [],
-   "notes": "No current new US listing found in Nov 2026 trackers. WMMA, no FP8.",
-   "sources": [
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
-  },
-  {
-   "id": "arcb580",
-   "name": "Arc B580",
+   "power_w": 200,
+   "price_basis": "new",
+   "id": "arcprob65",
+   "name": "Arc Pro B65",
    "vendor": "Intel",
-   "category": "consumer",
-   "year": 2024,
-   "price": null,
-   "price_basis": null,
-   "msrp": 249,
-   "mem_gb": 12,
+   "category": "workstation",
+   "year": 2026,
+   "price": 1200,
+   "mem_gb": 32,
    "mem_type": "GDDR6",
-   "mem_bw": 456,
-   "matrix": "160 XMX engines (Xe2)",
-   "fp16": 117,
-   "fp8": null,
-   "int8": 233,
-   "fp4": null,
-   "power_w": 190,
-   "interconnect": "PCIe 4.0 x8",
+   "mem_bw": 608,
+   "matrix": "160 XMX engines (20 Xe2 cores)",
+   "interconnect": "PCIe 5.0 x16",
+   "sources": [
+    "https://notebookcheck.net/Intel-s-Arc-Pro-B70-has-climbed-faster-than-AMD-s-32GB-Radeon-AI-Pro-R9700-and-memory-costs-alone-can-t-explain-why.1435374.0.html",
+    "https://www.tomshardware.com/pc-components/gpus/intel-arc-pro-b70-and-arc-pro-b65-gpus-bring-32gb-of-ram-to-ai-and-pro-apps-bigger-battlemage-finally-arrives-but-its-not-for-gaming"
+   ],
+   "notes": "Same 32 GB and bandwidth as the B70 with fewer cores. From ~$1,200 (Oct 2026); $910 at June launch. Compute scaled from B70 by core count."
+  },
+  {
    "estimated": [
     "fp16"
    ],
-   "notes": "Out of stock at reputable US retailers (Nov 2026).",
+   "msrp": 949,
+   "fp16": 184,
+   "fp8": null,
+   "int8": 367,
+   "fp4": null,
+   "power_w": 290,
+   "price_basis": "new",
+   "id": "arcprob70",
+   "name": "Arc Pro B70",
+   "vendor": "Intel",
+   "category": "workstation",
+   "year": 2026,
+   "price": 1500,
+   "mem_gb": 32,
+   "mem_type": "GDDR6",
+   "mem_bw": 608,
+   "matrix": "256 XMX engines (32 Xe2 cores)",
+   "interconnect": "PCIe 5.0 x16",
    "sources": [
-    "https://www.digitalcitizen.life/nvidia-rtx-5080-reaches-2250-as-graphics-card-prices-surge-across-amd-intel-and-geforce-lineups/",
-    "https://computingforgeeks.com/gpu-prices/",
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
+    "https://notebookcheck.net/Intel-s-Arc-Pro-B70-has-climbed-faster-than-AMD-s-32GB-Radeon-AI-Pro-R9700-and-memory-costs-alone-can-t-explain-why.1435374.0.html",
+    "https://www.tomshardware.com/pc-components/gpus/intel-arc-pro-b70-and-arc-pro-b65-gpus-bring-32gb-of-ram-to-ai-and-pro-apps-bigger-battlemage-finally-arrives-but-its-not-for-gaming",
+    "https://wccftech.com/big-battlemage-gpu-is-here-intel-arc-pro-b70-b65-32-gb-graphics-cards/"
+   ],
+   "notes": "'Big Battlemage'. Cheapest retailer-sold card ~$1,500 (Sparkle at Micro Center, Oct 2026); launched at $949. TDP configurable 160–290 W. FP16 = half the INT8 rate."
+  },
+  {
+   "estimated": [
+    "fp16"
+   ],
+   "msrp": 1200,
+   "fp16": 197,
+   "fp8": null,
+   "int8": 394,
+   "fp4": null,
+   "power_w": 400,
+   "price_basis": "new",
+   "id": "arcprob60dual",
+   "name": "Arc Pro B60 Dual 48GB",
+   "vendor": "Intel",
+   "category": "workstation",
+   "year": 2025,
+   "price": 2159,
+   "mem_gb": 48,
+   "mem_type": "GDDR6 (2× 24 GB)",
+   "mem_bw": 912,
+   "matrix": "2× 160 XMX engines (2× 20 Xe2 cores)",
+   "interconnect": "PCIe 5.0 x16 (x8 per GPU)",
+   "sources": [
+    "https://gpuprix.com/us/gpus/arc-pro-b60-dual-48gb",
+    "https://www.tweaktown.com/news/107051/maxsuns-new-arc-pro-b60-dual-48gb-ships-next-week-intel-gpu-card-costs-1200/index.html"
+   ],
+   "notes": "Two GPUs on one card, each with its own 24 GB and 456 GB/s; software sees two devices. $2,159 new in stock (Dec 16, 2026); launched ~$1,200. Needs a board that supports x8/x8 bifurcation."
+  },
+  {
+   "estimated": [
+    "price",
+    "fp16",
+    "fp8",
+    "int8",
+    "fp4"
+   ],
+   "msrp": null,
+   "fp16": 268,
+   "fp8": 535,
+   "int8": 535,
+   "fp4": 1071,
+   "power_w": 300,
+   "price_basis": "est",
+   "id": "rtxpro5000_72",
+   "name": "RTX PRO 5000 Blackwell 72GB",
+   "vendor": "NVIDIA",
+   "category": "workstation",
+   "year": 2025,
+   "price": 6300,
+   "mem_gb": 72,
+   "mem_type": "GDDR7 ECC",
+   "mem_bw": 1344,
+   "matrix": "Tensor (5th gen)",
+   "interconnect": "PCIe 5.0 x16",
+   "sources": [
+    "https://www.techradar.com/pro/great-news-nvidia-finally-has-a-72gb-graphics-card-but-since-its-the-rtx-pro-5000-blackwell-it-will-probably-cost-you-just-a-bit-more-than-a-64gb-ddr5-stick-sarcasm",
+    "https://www.nvidia.com/en-us/products/workstations/professional-desktop-gpus/rtx-pro-5000"
+   ],
+   "notes": "No confirmed price; ~$6,300 is a GB-for-GB estimate from the 48 GB card's $4,200 list (Dec 2025), and likely higher now. Tensor figures derived from NVIDIA's sparse FP4 'AI TOPS'."
   },
   {
    "id": "rtxpro6000",
@@ -344,8 +475,8 @@
    "vendor": "NVIDIA",
    "category": "workstation",
    "year": 2025,
-   "price": 13250,
-   "price_basis": "list",
+   "price": 16220,
+   "price_basis": "new",
    "msrp": 8565,
    "mem_gb": 96,
    "mem_type": "GDDR7 ECC",
@@ -359,12 +490,14 @@
    "interconnect": "PCIe 5.0 x16",
    "estimated": [
     "fp16",
+    "fp4",
     "fp8",
     "int8",
-    "fp4"
+    "price"
    ],
-   "notes": "NVIDIA raised pricing to $13,250 (55% over launch). Some street listings near $16,000. Launch retail ~$8,565.",
+   "notes": "Typical listing ~$16,220 (eBay, last 4 months, Dec 2026). NVIDIA list went to $13,250 earlier in 2026; launch retail ~$8,565.",
    "sources": [
+    "https://gpupoet.com/gpu/learn/price/december-2026/nvidia-rtx-pro-6000-blackwell-workstation",
     "https://www.tomshardware.com/pc-components/gpus/nvidia-raises-rtx-pro-6000-blackwell-gpu-pricing-to-usd13-250-55-percent-increase-over-msrp-in-a-years-time",
     "https://www.techpowerup.com/gpu-specs/"
    ]
@@ -375,7 +508,7 @@
    "vendor": "AMD",
    "category": "workstation",
    "year": 2025,
-   "price": 2968,
+   "price": 1700,
    "price_basis": "new",
    "msrp": 1299,
    "mem_gb": 32,
@@ -389,130 +522,69 @@
    "power_w": 300,
    "interconnect": "PCIe 5.0 x16",
    "estimated": [
-    "price",
     "fp16",
     "fp8",
     "int8"
    ],
-   "notes": "No new US stock on Amazon (Nov 11). Price is an ASUS Turbo import listing; AMD list $1,299.",
+   "notes": "From $1,700 at Micro Center (Oct 27, 2026), up 31% from the $1,299 launch price.",
    "sources": [
+    "https://notebookcheck.net/Intel-s-Arc-Pro-B70-has-climbed-faster-than-AMD-s-32GB-Radeon-AI-Pro-R9700-and-memory-costs-alone-can-t-explain-why.1435374.0.html",
     "https://computingforgeeks.com/gpu-prices/",
     "https://www.techpowerup.com/gpu-specs/"
    ]
   },
   {
-   "id": "a100",
-   "name": "A100 80GB SXM",
-   "vendor": "NVIDIA",
-   "category": "datacenter",
-   "year": 2020,
-   "price": 16000,
-   "price_basis": "est",
+   "estimated": [],
    "msrp": null,
-   "mem_gb": 80,
-   "mem_type": "HBM2e",
-   "mem_bw": 2039,
-   "matrix": "432 Tensor (3rd gen)",
-   "fp16": 312,
-   "fp8": null,
-   "int8": 624,
-   "fp4": null,
-   "power_w": 400,
-   "interconnect": "NVLink 3, 600 GB/s",
-   "estimated": [
-    "price"
-   ],
-   "notes": "$15K–17K range midpoint (Oct 2026). No FP8.",
+   "fp16": 5000,
+   "fp8": 20100,
+   "int8": 5000,
+   "fp4": 40300,
+   "power_w": null,
+   "price_basis": null,
+   "id": "mi455x",
+   "name": "Instinct MI455X",
+   "vendor": "AMD",
+   "category": "datacenter",
+   "year": 2026,
+   "price": null,
+   "mem_gb": 432,
+   "mem_type": "HBM4",
+   "mem_bw": 23300,
+   "matrix": "CDNA 5 Matrix Cores (256 WGPs)",
+   "interconnect": "UALink/UALoE, 3.6 TB/s",
    "sources": [
-    "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
+    "https://www.amd.com/en/products/accelerators/instinct/mi400/mi455x.html"
+   ],
+   "notes": "Most memory per accelerator on this list. Sold in Helios 72-GPU racks; no public price. FP8 is AMD's MXFP8 figure as listed."
   },
   {
-   "id": "h100pcie",
-   "name": "H100 PCIe 80GB",
+   "estimated": [
+    "power_w"
+   ],
+   "msrp": null,
+   "fp16": null,
+   "fp8": 4000,
+   "int8": 250,
+   "fp4": 35000,
+   "power_w": 1800,
+   "price_basis": null,
+   "id": "rubin",
+   "name": "Rubin (VR200)",
    "vendor": "NVIDIA",
    "category": "datacenter",
-   "year": 2022,
-   "price": 28000,
-   "price_basis": "est",
-   "msrp": null,
-   "mem_gb": 80,
-   "mem_type": "HBM2e",
-   "mem_bw": 2000,
-   "matrix": "456 Tensor (4th gen)",
-   "fp16": 756,
-   "fp8": 1513,
-   "int8": 1513,
-   "fp4": null,
-   "power_w": 350,
-   "interconnect": "PCIe 5.0 x16, NVLink bridge 600 GB/s",
-   "estimated": [
-    "price"
-   ],
-   "notes": "Sources quote $25K–40K for H100 generally; PCIe sits at the low end.",
+   "year": 2026,
+   "price": null,
+   "mem_gb": 288,
+   "mem_type": "HBM4",
+   "mem_bw": 22000,
+   "matrix": "Tensor (6th gen)",
+   "interconnect": "NVLink 6, 3.6 TB/s",
    "sources": [
-    "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
-    "https://www.nvidia.com/en-us/data-center/h100/"
-   ]
-  },
-  {
-   "id": "h100sxm",
-   "name": "H100 SXM 80GB",
-   "vendor": "NVIDIA",
-   "category": "datacenter",
-   "year": 2022,
-   "price": 31000,
-   "price_basis": "est",
-   "msrp": null,
-   "mem_gb": 80,
-   "mem_type": "HBM3",
-   "mem_bw": 3350,
-   "matrix": "528 Tensor (4th gen)",
-   "fp16": 989,
-   "fp8": 1979,
-   "int8": 1979,
-   "fp4": null,
-   "power_w": 700,
-   "interconnect": "NVLink 4, 900 GB/s",
-   "estimated": [
-    "price"
+    "https://glennklockwood.com/garden/processors/r200",
+    "https://www.tomshardware.com/tech-industry/artificial-intelligence/price-of-nvidias-vera-rubin-nvl72-racks-skyrockets-to-as-much-as-usd8-8-million-apiece-but-server-makers-margins-will-be-tight-nvidia-is-moving-closer-to-shipping-entire-full-scale-systems"
    ],
-   "notes": "~$31K for a new card (Aug 2026); $27K–40K range. 8-GPU HGX board $250K–320K.",
-   "sources": [
-    "https://intuitionlabs.ai/articles/data-center-gpu-prices",
-    "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
-    "https://www.nvidia.com/en-us/data-center/h100/"
-   ]
-  },
-  {
-   "id": "h200",
-   "name": "H200 SXM 141GB",
-   "vendor": "NVIDIA",
-   "category": "datacenter",
-   "year": 2024,
-   "price": 35000,
-   "price_basis": "est",
-   "msrp": null,
-   "mem_gb": 141,
-   "mem_type": "HBM3e",
-   "mem_bw": 4800,
-   "matrix": "528 Tensor (4th gen)",
-   "fp16": 989,
-   "fp8": 1979,
-   "int8": 1979,
-   "fp4": null,
-   "power_w": 700,
-   "interconnect": "NVLink 4, 900 GB/s",
-   "estimated": [
-    "price"
-   ],
-   "notes": "Street $30K–40K, SXM $32K–40K. Same compute as H100, more and faster memory.",
-   "sources": [
-    "https://intuitionlabs.ai/articles/data-center-gpu-prices",
-    "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
-    "https://www.nvidia.com/en-us/data-center/h200/"
-   ]
+   "notes": "Shipping to cloud providers in late 2026, sold only as Vera Rubin NVL72 racks (reported up to $8.8M each). FP4 shown is the dense/training rate (50 PF with NVFP4 inference tricks). INT8 is deliberately cut down."
   },
   {
    "id": "b200",
@@ -601,85 +673,6 @@
    ]
   },
   {
-   "id": "l40s",
-   "name": "L40S",
-   "vendor": "NVIDIA",
-   "category": "datacenter",
-   "year": 2023,
-   "price": 9000,
-   "price_basis": "est",
-   "msrp": null,
-   "mem_gb": 48,
-   "mem_type": "GDDR6 ECC",
-   "mem_bw": 864,
-   "matrix": "568 Tensor (4th gen)",
-   "fp16": 362,
-   "fp8": 733,
-   "int8": 733,
-   "fp4": null,
-   "power_w": 350,
-   "interconnect": "PCIe 4.0 x16",
-   "estimated": [
-    "price"
-   ],
-   "notes": "Price is a 2025 reseller estimate, not rechecked for Nov 2026.",
-   "sources": [
-    "https://www.techpowerup.com/gpu-specs/"
-   ]
-  },
-  {
-   "id": "mi300x",
-   "name": "Instinct MI300X",
-   "vendor": "AMD",
-   "category": "datacenter",
-   "year": 2023,
-   "price": null,
-   "price_basis": null,
-   "msrp": null,
-   "mem_gb": 192,
-   "mem_type": "HBM3",
-   "mem_bw": 5300,
-   "matrix": "1,216 Matrix Cores (CDNA 3)",
-   "fp16": 1307,
-   "fp8": 2615,
-   "int8": 2615,
-   "fp4": null,
-   "power_w": 750,
-   "interconnect": "Infinity Fabric, 896 GB/s",
-   "estimated": [],
-   "notes": "List price not disclosed. Cloud from $2.59/GPU-hr.",
-   "sources": [
-    "https://intuitionlabs.ai/articles/data-center-gpu-prices",
-    "https://www.amd.com/en/products/accelerators/instinct.html"
-   ]
-  },
-  {
-   "id": "mi325x",
-   "name": "Instinct MI325X",
-   "vendor": "AMD",
-   "category": "datacenter",
-   "year": 2024,
-   "price": null,
-   "price_basis": null,
-   "msrp": null,
-   "mem_gb": 256,
-   "mem_type": "HBM3e",
-   "mem_bw": 6000,
-   "matrix": "1,216 Matrix Cores (CDNA 3)",
-   "fp16": 1307,
-   "fp8": 2615,
-   "int8": 2615,
-   "fp4": null,
-   "power_w": 1000,
-   "interconnect": "Infinity Fabric, 896 GB/s",
-   "estimated": [],
-   "notes": "List price not disclosed. Cloud median ~$3.10/GPU-hr.",
-   "sources": [
-    "https://intuitionlabs.ai/articles/data-center-gpu-prices",
-    "https://www.amd.com/en/products/accelerators/instinct.html"
-   ]
-  },
-  {
    "id": "mi355x",
    "name": "Instinct MI355X",
    "vendor": "AMD",
@@ -703,6 +696,31 @@
    "sources": [
     "https://intuitionlabs.ai/articles/data-center-gpu-prices",
     "https://www.amd.com/en/products/accelerators/instinct.html"
+   ]
+  },
+  {
+   "id": "tpu7",
+   "name": "TPU v7 Ironwood",
+   "vendor": "Google",
+   "category": "datacenter",
+   "year": 2025,
+   "price": null,
+   "price_basis": "cloud",
+   "msrp": null,
+   "mem_gb": 192,
+   "mem_type": "HBM3e",
+   "mem_bw": 7370,
+   "matrix": "MXUs",
+   "fp16": null,
+   "fp8": 4614,
+   "int8": null,
+   "fp4": null,
+   "power_w": null,
+   "interconnect": "ICI, 9,216-chip pods",
+   "estimated": [],
+   "notes": "Google Cloud only, not sold.",
+   "sources": [
+    "https://cloud.google.com/tpu/docs/system-architecture-tpu-vm"
    ]
   },
   {
@@ -733,28 +751,58 @@
    ]
   },
   {
-   "id": "tpu7",
-   "name": "TPU v7 Ironwood",
-   "vendor": "Google",
+   "id": "h200",
+   "name": "H200 SXM 141GB",
+   "vendor": "NVIDIA",
    "category": "datacenter",
-   "year": 2025,
-   "price": null,
-   "price_basis": "cloud",
+   "year": 2024,
+   "price": 35000,
+   "price_basis": "est",
    "msrp": null,
-   "mem_gb": 192,
+   "mem_gb": 141,
    "mem_type": "HBM3e",
-   "mem_bw": 7370,
-   "matrix": "MXUs",
-   "fp16": null,
-   "fp8": 4614,
-   "int8": null,
+   "mem_bw": 4800,
+   "matrix": "528 Tensor (4th gen)",
+   "fp16": 989,
+   "fp8": 1979,
+   "int8": 1979,
    "fp4": null,
-   "power_w": null,
-   "interconnect": "ICI, 9,216-chip pods",
-   "estimated": [],
-   "notes": "Google Cloud only, not sold.",
+   "power_w": 700,
+   "interconnect": "NVLink 4, 900 GB/s",
+   "estimated": [
+    "price"
+   ],
+   "notes": "Street $30K–40K, SXM $32K–40K. Same compute as H100, more and faster memory.",
    "sources": [
-    "https://cloud.google.com/tpu/docs/system-architecture-tpu-vm"
+    "https://intuitionlabs.ai/articles/data-center-gpu-prices",
+    "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
+    "https://www.nvidia.com/en-us/data-center/h200/"
+   ]
+  },
+  {
+   "id": "mi325x",
+   "name": "Instinct MI325X",
+   "vendor": "AMD",
+   "category": "datacenter",
+   "year": 2024,
+   "price": null,
+   "price_basis": null,
+   "msrp": null,
+   "mem_gb": 256,
+   "mem_type": "HBM3e",
+   "mem_bw": 6000,
+   "matrix": "1,216 Matrix Cores (CDNA 3)",
+   "fp16": 1307,
+   "fp8": 2615,
+   "int8": 2615,
+   "fp4": null,
+   "power_w": 1000,
+   "interconnect": "Infinity Fabric, 896 GB/s",
+   "estimated": [],
+   "notes": "List price not disclosed. Cloud median ~$3.10/GPU-hr.",
+   "sources": [
+    "https://intuitionlabs.ai/articles/data-center-gpu-prices",
+    "https://www.amd.com/en/products/accelerators/instinct.html"
    ]
   },
   {
@@ -806,6 +854,169 @@
    "sources": []
   },
   {
+   "id": "mi300x",
+   "name": "Instinct MI300X",
+   "vendor": "AMD",
+   "category": "datacenter",
+   "year": 2023,
+   "price": null,
+   "price_basis": null,
+   "msrp": null,
+   "mem_gb": 192,
+   "mem_type": "HBM3",
+   "mem_bw": 5300,
+   "matrix": "1,216 Matrix Cores (CDNA 3)",
+   "fp16": 1307,
+   "fp8": 2615,
+   "int8": 2615,
+   "fp4": null,
+   "power_w": 750,
+   "interconnect": "Infinity Fabric, 896 GB/s",
+   "estimated": [],
+   "notes": "List price not disclosed. Cloud from $2.59/GPU-hr.",
+   "sources": [
+    "https://intuitionlabs.ai/articles/data-center-gpu-prices",
+    "https://www.amd.com/en/products/accelerators/instinct.html"
+   ]
+  },
+  {
+   "id": "l40s",
+   "name": "L40S",
+   "vendor": "NVIDIA",
+   "category": "datacenter",
+   "year": 2023,
+   "price": 9000,
+   "price_basis": "est",
+   "msrp": null,
+   "mem_gb": 48,
+   "mem_type": "GDDR6 ECC",
+   "mem_bw": 864,
+   "matrix": "568 Tensor (4th gen)",
+   "fp16": 362,
+   "fp8": 733,
+   "int8": 733,
+   "fp4": null,
+   "power_w": 350,
+   "interconnect": "PCIe 4.0 x16",
+   "estimated": [
+    "price"
+   ],
+   "notes": "Price is a 2025 reseller estimate, not rechecked for Nov 2026.",
+   "sources": [
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "h100pcie",
+   "name": "H100 PCIe 80GB",
+   "vendor": "NVIDIA",
+   "category": "datacenter",
+   "year": 2022,
+   "price": 28000,
+   "price_basis": "est",
+   "msrp": null,
+   "mem_gb": 80,
+   "mem_type": "HBM2e",
+   "mem_bw": 2000,
+   "matrix": "456 Tensor (4th gen)",
+   "fp16": 756,
+   "fp8": 1513,
+   "int8": 1513,
+   "fp4": null,
+   "power_w": 350,
+   "interconnect": "PCIe 5.0 x16, NVLink bridge 600 GB/s",
+   "estimated": [
+    "price"
+   ],
+   "notes": "Sources quote $25K–40K for H100 generally; PCIe sits at the low end.",
+   "sources": [
+    "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
+    "https://www.nvidia.com/en-us/data-center/h100/"
+   ]
+  },
+  {
+   "id": "h100sxm",
+   "name": "H100 SXM 80GB",
+   "vendor": "NVIDIA",
+   "category": "datacenter",
+   "year": 2022,
+   "price": 31000,
+   "price_basis": "est",
+   "msrp": null,
+   "mem_gb": 80,
+   "mem_type": "HBM3",
+   "mem_bw": 3350,
+   "matrix": "528 Tensor (4th gen)",
+   "fp16": 989,
+   "fp8": 1979,
+   "int8": 1979,
+   "fp4": null,
+   "power_w": 700,
+   "interconnect": "NVLink 4, 900 GB/s",
+   "estimated": [
+    "price"
+   ],
+   "notes": "~$31K for a new card (Aug 2026); $27K–40K range. 8-GPU HGX board $250K–320K.",
+   "sources": [
+    "https://intuitionlabs.ai/articles/data-center-gpu-prices",
+    "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
+    "https://www.nvidia.com/en-us/data-center/h100/"
+   ]
+  },
+  {
+   "id": "a100",
+   "name": "A100 80GB SXM",
+   "vendor": "NVIDIA",
+   "category": "datacenter",
+   "year": 2020,
+   "price": 16000,
+   "price_basis": "est",
+   "msrp": null,
+   "mem_gb": 80,
+   "mem_type": "HBM2e",
+   "mem_bw": 2039,
+   "matrix": "432 Tensor (3rd gen)",
+   "fp16": 312,
+   "fp8": null,
+   "int8": 624,
+   "fp4": null,
+   "power_w": 400,
+   "interconnect": "NVLink 3, 600 GB/s",
+   "estimated": [
+    "price"
+   ],
+   "notes": "$15K–17K range midpoint (Oct 2026). No FP8.",
+   "sources": [
+    "https://intuitionlabs.ai/articles/nvidia-ai-gpu-pricing-guide",
+    "https://www.techpowerup.com/gpu-specs/"
+   ]
+  },
+  {
+   "id": "p100a",
+   "name": "Blackhole p100a",
+   "vendor": "Tenstorrent",
+   "category": "accelerator",
+   "year": 2025,
+   "price": 999,
+   "price_basis": "list",
+   "msrp": 999,
+   "mem_gb": 28,
+   "mem_type": "GDDR6",
+   "mem_bw": 448,
+   "matrix": "120 Tensix cores",
+   "fp16": null,
+   "fp8": 664,
+   "int8": null,
+   "fp4": null,
+   "power_w": 300,
+   "interconnect": "PCIe 5.0 x16",
+   "estimated": [],
+   "notes": "Block FP8. No Ethernet ports.",
+   "sources": [
+    "https://www.tenstorrent.com/cards"
+   ]
+  },
+  {
    "id": "p150a",
    "name": "Blackhole p150a",
    "vendor": "Tenstorrent",
@@ -832,26 +1043,29 @@
    ]
   },
   {
-   "id": "p100a",
-   "name": "Blackhole p100a",
+   "id": "n150d",
+   "name": "Wormhole n150d",
    "vendor": "Tenstorrent",
    "category": "accelerator",
-   "year": 2025,
-   "price": 999,
+   "year": 2024,
+   "price": 1099,
    "price_basis": "list",
-   "msrp": 999,
-   "mem_gb": 28,
+   "msrp": 1099,
+   "mem_gb": 12,
    "mem_type": "GDDR6",
-   "mem_bw": 448,
-   "matrix": "120 Tensix cores",
+   "mem_bw": 288,
+   "matrix": "72 Tensix cores",
    "fp16": null,
-   "fp8": 664,
+   "fp8": 262,
    "int8": null,
    "fp4": null,
-   "power_w": 300,
-   "interconnect": "PCIe 5.0 x16",
-   "estimated": [],
-   "notes": "Block FP8. No Ethernet ports.",
+   "power_w": 160,
+   "interconnect": "PCIe 4.0 x16, 2× QSFP-DD 200G",
+   "estimated": [
+    "fp8",
+    "mem_bw"
+   ],
+   "notes": "Memory/compute from earlier Tenstorrent spec sheets.",
    "sources": [
     "https://www.tenstorrent.com/cards"
    ]
@@ -885,34 +1099,6 @@
    ]
   },
   {
-   "id": "n150d",
-   "name": "Wormhole n150d",
-   "vendor": "Tenstorrent",
-   "category": "accelerator",
-   "year": 2024,
-   "price": 1099,
-   "price_basis": "list",
-   "msrp": 1099,
-   "mem_gb": 12,
-   "mem_type": "GDDR6",
-   "mem_bw": 288,
-   "matrix": "72 Tensix cores",
-   "fp16": null,
-   "fp8": 262,
-   "int8": null,
-   "fp4": null,
-   "power_w": 160,
-   "interconnect": "PCIe 4.0 x16, 2× QSFP-DD 200G",
-   "estimated": [
-    "fp8",
-    "mem_bw"
-   ],
-   "notes": "Memory/compute from earlier Tenstorrent spec sheets.",
-   "sources": [
-    "https://www.tenstorrent.com/cards"
-   ]
-  },
-  {
    "id": "ai100ultra",
    "name": "Cloud AI 100 Ultra",
    "vendor": "Qualcomm",
@@ -936,88 +1122,61 @@
    "sources": []
   },
   {
-   "id": "dgxspark",
-   "name": "DGX Spark (128GB)",
-   "vendor": "NVIDIA",
-   "category": "aio",
-   "year": 2025,
-   "price": 6950,
-   "price_basis": "list",
-   "msrp": 3999,
-   "mem_gb": 128,
-   "mem_type": "LPDDR5X (unified)",
-   "mem_bw": 273,
-   "matrix": "GB10, Tensor (5th gen)",
+   "estimated": [
+    "fp16",
+    "fp8",
+    "int8",
+    "mem_bw"
+   ],
+   "msrp": 4999,
    "fp16": 125,
    "fp8": 250,
    "int8": 250,
    "fp4": 500,
    "power_w": 240,
-   "interconnect": "ConnectX-7 200 GbE, 10 GbE",
-   "estimated": [
-    "fp16",
-    "fp8",
-    "int8"
-   ],
-   "notes": "NVIDIA raised list to $6,950 on Oct 2, 2026 (was $3,999 at launch, $4,699 from Feb). 64 GB partner models from $4,999. FP4 = 1 PF sparse halved.",
-   "sources": [
-    "https://openclawdc.com/gear/dgx-spark/",
-    "https://shattered.io/dgx-spark-vs-mac-studio-ryzen-ai-halo-local-ai-2026/"
-   ]
-  },
-  {
-   "id": "gx10",
-   "name": "ASUS Ascent GX10",
-   "vendor": "ASUS",
-   "category": "aio",
-   "year": 2025,
-   "price": 5599,
    "price_basis": "list",
-   "msrp": 2999,
-   "mem_gb": 128,
-   "mem_type": "LPDDR5X (unified)",
-   "mem_bw": 273,
-   "matrix": "GB10, Tensor (5th gen)",
-   "fp16": 125,
-   "fp8": 250,
-   "int8": 250,
-   "fp4": 500,
-   "power_w": 240,
-   "interconnect": "ConnectX-7 200 GbE",
-   "estimated": [
-    "fp16",
-    "fp8",
-    "int8"
-   ],
-   "notes": "Same GB10 chip as DGX Spark. asus.com 'starting at $5,599' (Nov 14, 2026); 1 TB config $5,999 earlier.",
-   "sources": [
-    "https://openclawdc.com/gear/dgx-spark/"
-   ]
-  },
-  {
-   "id": "m5ultra",
-   "name": "Mac Studio (M5 Ultra, base)",
-   "vendor": "Apple",
+   "id": "sparkpartner64",
+   "name": "DGX Spark-class GB10 (64GB)",
+   "vendor": "NVIDIA partners",
    "category": "aio",
    "year": 2026,
-   "price": 5499,
-   "price_basis": "list",
-   "msrp": 5499,
-   "mem_gb": 96,
+   "price": 4999,
+   "mem_gb": 64,
    "mem_type": "LPDDR5X (unified)",
-   "mem_bw": 1200,
-   "matrix": "GPU Neural Accelerators",
+   "mem_bw": 273,
+   "matrix": "GB10, Tensor (5th gen)",
+   "interconnect": "ConnectX-7 200 GbE",
+   "sources": [
+    "https://hwbusters.com/news/nvidia-dgx-spark-64gb-arrives-at-4999-as-the-128gb-model-jumps-to-6950/",
+    "https://aliteq.com/dgx-spark-price.md"
+   ],
+   "notes": "Partner-only 64 GB GB10 boxes from $4,999 (Gigabyte at Newegg). Bandwidth assumed same as 128 GB model."
+  },
+  {
+   "id": "fw495",
+   "name": "Framework Desktop (Ryzen AI Max+ PRO 495, 192GB)",
+   "vendor": "Framework",
+   "category": "aio",
+   "year": 2026,
+   "price": 6799,
+   "price_basis": "list",
+   "msrp": 6799,
+   "mem_gb": 192,
+   "mem_type": "LPDDR5X-8533 (unified)",
+   "mem_bw": 273,
+   "matrix": "Radeon iGPU + NPU",
    "fp16": null,
    "fp8": null,
    "int8": null,
    "fp4": null,
    "power_w": null,
-   "interconnect": "Thunderbolt 5, 10 GbE",
+   "interconnect": "USB4, 5 GbE",
    "estimated": [
-    "mem_gb"
+    "mem_bw"
    ],
-   "notes": "From $5,499; up to 512 GB and 1.2 TB/s per Apple. Base memory assumed 96 GB (like M3 Ultra). Apple doesn't publish matrix TFLOPS.",
+   "notes": "'Gorgon Halo' DIY pre-order, shipping from Nov 2026. Bandwidth estimated from 256-bit LPDDR5X-8533.",
    "sources": [
+    "https://www.phoronix.com/news/framework-desktop-gorgon-halo",
     "https://shattered.io/dgx-spark-vs-mac-studio-ryzen-ai-halo-local-ai-2026/"
    ]
   },
@@ -1046,6 +1205,118 @@
    ],
    "notes": "Starts at $2,499 base. 128 GB price is an estimate from Apple's usual upgrade pricing; bandwidth estimated as 4× base M5 (153 GB/s).",
    "sources": [
+    "https://shattered.io/dgx-spark-vs-mac-studio-ryzen-ai-halo-local-ai-2026/"
+   ]
+  },
+  {
+   "estimated": [],
+   "msrp": null,
+   "fp16": null,
+   "fp8": null,
+   "int8": null,
+   "fp4": null,
+   "power_w": null,
+   "price_basis": "list",
+   "id": "m5ultra512",
+   "name": "Mac Studio (M5 Ultra, 512GB)",
+   "vendor": "Apple",
+   "category": "aio",
+   "year": 2026,
+   "price": 22299,
+   "mem_gb": 512,
+   "mem_type": "LPDDR5X (unified)",
+   "mem_bw": 1200,
+   "matrix": "GPU Neural Accelerators",
+   "interconnect": "Thunderbolt 5, 10 GbE",
+   "sources": [
+    "https://www.tweaktown.com/news/114370/apple-wants-15-500-for-512gb-of-ram-in-the-m5-ultra-mac-studio-a-maxed-out-unit-costs-29-799/index.html"
+   ],
+   "notes": "Cheapest 512 GB config: the memory upgrade alone is +$15,500. Most memory you can buy in one desktop box; first units shipped in December 2026."
+  },
+  {
+   "id": "m5ultra",
+   "name": "Mac Studio (M5 Ultra, 96GB)",
+   "vendor": "Apple",
+   "category": "aio",
+   "year": 2026,
+   "price": 6799,
+   "price_basis": "list",
+   "msrp": 5499,
+   "mem_gb": 96,
+   "mem_type": "LPDDR5X (unified)",
+   "mem_bw": 1200,
+   "matrix": "GPU Neural Accelerators",
+   "fp16": null,
+   "fp8": null,
+   "int8": null,
+   "fp4": null,
+   "power_w": null,
+   "interconnect": "Thunderbolt 5, 10 GbE",
+   "estimated": [],
+   "notes": "Base config $6,799 with 96 GB/1 TB (announced at $5,499). 256 GB is a +$4,000 option. 1.2 TB/s per Apple. Apple doesn't publish matrix TFLOPS.",
+   "sources": [
+    "https://www.tweaktown.com/news/114370/apple-wants-15-500-for-512gb-of-ram-in-the-m5-ultra-mac-studio-a-maxed-out-unit-costs-29-799/index.html",
+    "https://shattered.io/dgx-spark-vs-mac-studio-ryzen-ai-halo-local-ai-2026/"
+   ]
+  },
+  {
+   "id": "gx10",
+   "name": "ASUS Ascent GX10 (128GB)",
+   "vendor": "ASUS",
+   "category": "aio",
+   "year": 2025,
+   "price": 5999,
+   "price_basis": "list",
+   "msrp": 2999,
+   "mem_gb": 128,
+   "mem_type": "LPDDR5X (unified)",
+   "mem_bw": 273,
+   "matrix": "GB10, Tensor (5th gen)",
+   "fp16": 125,
+   "fp8": 250,
+   "int8": 250,
+   "fp4": 500,
+   "power_w": 240,
+   "interconnect": "ConnectX-7 200 GbE",
+   "estimated": [
+    "fp16",
+    "fp8",
+    "int8"
+   ],
+   "notes": "Same GB10 chip as DGX Spark. 128GB/1TB $5,999 on NVIDIA's marketplace (Dec 1, 2026, out of stock); 4TB $7,999; 64GB version $5,599. Dell's GB10 is $7,901, MSI EdgeXpert $8,499.",
+   "sources": [
+    "https://aliteq.com/dgx-spark-price.md",
+    "https://openclawdc.com/gear/dgx-spark/"
+   ]
+  },
+  {
+   "id": "dgxspark",
+   "name": "DGX Spark (128GB)",
+   "vendor": "NVIDIA",
+   "category": "aio",
+   "year": 2025,
+   "price": 6950,
+   "price_basis": "list",
+   "msrp": 3999,
+   "mem_gb": 128,
+   "mem_type": "LPDDR5X (unified)",
+   "mem_bw": 273,
+   "matrix": "GB10, Tensor (5th gen)",
+   "fp16": 125,
+   "fp8": 250,
+   "int8": 250,
+   "fp4": 500,
+   "power_w": 240,
+   "interconnect": "ConnectX-7 200 GbE, 10 GbE",
+   "estimated": [
+    "fp16",
+    "fp8",
+    "int8"
+   ],
+   "notes": "NVIDIA raised list to $6,950 on Oct 2, 2026 (was $3,999 at launch, $4,699 from Feb). 64 GB partner models from $4,999. FP4 = 1 PF sparse halved.",
+   "sources": [
+    "https://aliteq.com/dgx-spark-price.md",
+    "https://openclawdc.com/gear/dgx-spark/",
     "https://shattered.io/dgx-spark-vs-mac-studio-ryzen-ai-halo-local-ai-2026/"
    ]
   },
@@ -1101,34 +1372,6 @@
    "notes": "gmktec.com $3,499.99 (Nov 14, 2026).",
    "sources": [
     "https://openclawdc.com/gear/dgx-spark/"
-   ]
-  },
-  {
-   "id": "fw495",
-   "name": "Framework Desktop (Ryzen AI Max+ PRO 495, 192GB)",
-   "vendor": "Framework",
-   "category": "aio",
-   "year": 2026,
-   "price": 6799,
-   "price_basis": "list",
-   "msrp": 6799,
-   "mem_gb": 192,
-   "mem_type": "LPDDR5X-8533 (unified)",
-   "mem_bw": 273,
-   "matrix": "Radeon iGPU + NPU",
-   "fp16": null,
-   "fp8": null,
-   "int8": null,
-   "fp4": null,
-   "power_w": null,
-   "interconnect": "USB4, 5 GbE",
-   "estimated": [
-    "mem_bw"
-   ],
-   "notes": "'Gorgon Halo' DIY pre-order, shipping from Nov 2026. Bandwidth estimated from 256-bit LPDDR5X-8533.",
-   "sources": [
-    "https://www.phoronix.com/news/framework-desktop-gorgon-halo",
-    "https://shattered.io/dgx-spark-vs-mac-studio-ryzen-ai-halo-local-ai-2026/"
    ]
   },
   {
